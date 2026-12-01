@@ -26,7 +26,7 @@ documents:
     - href: /documents/exam/PQB.Egzaminy.zdalne-Przewodnik.dla.kandydata.PL.pdf
       text: Egzaminy zdalne – przewodnik dla kandydata (PL)
     - href: /documents/IREB_community_affiliated_member_Certificate_PolishQualityBoard_pl.pdf
-      text: Certyfikat IREB
+      text: Certyfikat IREB®
 contact:
   label: Kontakt
   email:
