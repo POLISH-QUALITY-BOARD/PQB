@@ -29,7 +29,8 @@ const announcement = defineCollection({
   pattern: 'announcement.md',
   single: true,
   schema: s.object({
-    body: s.markdown()
+    istqb: s.markdown(),
+    ireb: s.markdown()
   })
 });
 
