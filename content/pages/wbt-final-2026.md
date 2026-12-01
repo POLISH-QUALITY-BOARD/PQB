@@ -1,6 +1,6 @@
 ---
 heading: World's Best Tester Final 2026
-videoId: StG4Mid7GG7d
+videoId: vuRzkVeVCZg8
 videoTitle: World's Best Tester Final 2026
 ---
 
