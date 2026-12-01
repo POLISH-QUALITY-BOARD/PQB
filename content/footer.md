@@ -52,7 +52,6 @@ copyright: Polish Quality Board. Wszelkie prawa zastrzeżone.
 additionalItems:
   - 'KRS: 0001200368'
   - 'NIP: 5543040791'
-  - 'REGON: 543007740'
 privacyPolicy:
   href: /polityka-prywatnosci
   text: Polityka prywatności
