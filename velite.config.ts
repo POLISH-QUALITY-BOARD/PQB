@@ -247,16 +247,25 @@ const scrPage = defineCollection({
   })
 });
 
+const wbtPageSchema = s.object({
+  heading: s.string(),
+  videoId: s.string(),
+  videoTitle: s.string(),
+  body: s.markdown()
+});
+
 const wbtPoland2026Page = defineCollection({
   name: 'WbtPoland2026Page',
   pattern: 'pages/wbt-poland-2026.md',
   single: true,
-  schema: s.object({
-    heading: s.string(),
-    videoId: s.string(),
-    videoTitle: s.string(),
-    body: s.markdown()
-  })
+  schema: wbtPageSchema
+});
+
+const wbtFinal2026Page = defineCollection({
+  name: 'WbtFinal2026Page',
+  pattern: 'pages/wbt-final-2026.md',
+  single: true,
+  schema: wbtPageSchema
 });
 
 const footer = defineCollection({
@@ -702,6 +711,7 @@ export default defineConfig({
     scr,
     scrPage,
     wbtPoland2026Page,
+    wbtFinal2026Page,
     syllabi,
     footer,
     cookieConsent,
