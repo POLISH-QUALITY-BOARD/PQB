@@ -32,7 +32,7 @@
     class="block w-full mb-12"
   >
     <enhanced:img
-      src="#lib/assets/istqb-portfolio-v3-7-balanced.webp"
+      src="#lib/assets/istqb-portfolio.svg"
       alt={anchor.image.alt}
       class="w-full h-auto block object-contain max-h-150"
     />
