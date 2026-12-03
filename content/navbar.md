@@ -17,8 +17,12 @@ navbarItems:
         text: Statut
       - href: /#wartosci-wizja-i-misja
         text: Wartości, wizja i misja
-  - href: /#portfolio-istqb
-    text: Portfolio ISTQB®
+  - text: Portfolio
+    children:
+      - href: /portfolio-istqb
+        text: Portfolio ISTQB®
+      - href: /portfolio-ireb
+        text: Portfolio IREB®
   - href: /sylabusy
     text: Sylabusy
   - href: /scr

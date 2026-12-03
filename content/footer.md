@@ -6,8 +6,10 @@ navigation:
   links:
     - href: /#o-nas
       text: O nas
-    - href: /#portfolio-istqb
+    - href: /portfolio-istqb
       text: Portfolio ISTQB®
+    - href: /portfolio-ireb
+      text: Portfolio IREB®
     - href: /sylabusy
       text: Sylabusy
     - href: /#akredytacja
