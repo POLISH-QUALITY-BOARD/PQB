@@ -2,21 +2,12 @@
   import Section from '#lib/components/Section.svelte';
   import Dictionary from '#lib/components/sections/Portfolio/Dictionary.svelte';
   import Register from '#lib/components/sections/Portfolio/SCR.svelte';
-  import type { Dictionary as DictionaryData, Portfolio, Scr } from '#velite';
+  import { istqbDictionary, istqbPortfolio, istqbScr } from '#velite';
 
-  let {
-    heading: headingTitle,
-    anchor,
-    body,
-    dictionary,
-    scr
-  }: Portfolio & {
-    dictionary: DictionaryData;
-    scr: Scr;
-  } = $props();
+  const { heading: headingTitle, anchor, body } = istqbPortfolio;
 </script>
 
-<Section level={2} id="portfolio-istqb" class="bg-gray-50">
+<Section level={1} class="bg-gray-50">
   {#snippet heading()}{headingTitle}{/snippet}
 
   <div class="text-gray-600 mb-10 space-y-4">
@@ -24,8 +15,9 @@
     {@html body}
   </div>
 
+  <!-- eslint-disable svelte/no-navigation-without-resolve -->
   <a
-    href="https://www.istqb.org/"
+    href={anchor.href}
     target="_blank"
     rel="noopener noreferrer"
     title={anchor.title}
@@ -37,9 +29,10 @@
       class="w-full h-auto block object-contain max-h-150"
     />
   </a>
+  <!-- eslint-enable svelte/no-navigation-without-resolve -->
 
   <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-14">
-    <Dictionary {...dictionary} />
-    <Register {...scr} />
+    <Dictionary {...istqbDictionary} />
+    <Register {...istqbScr} />
   </div>
 </Section>

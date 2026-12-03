@@ -51,18 +51,22 @@ const navbar = defineCollection({
       closeLabel: s.string()
     }),
     navbarItems: s.array(
-      s.object({
-        href: href(),
-        text: s.string(),
-        children: s
-          .array(
+      s.union([
+        s.object({
+          href: href().optional(),
+          text: s.string(),
+          children: s.array(
             s.object({
               href: href(),
               text: s.string()
             })
           )
-          .optional()
-      })
+        }),
+        s.object({
+          href: href(),
+          text: s.string()
+        })
+      ])
     ),
     joinUsButton: s.object({
       href: href(),
@@ -163,56 +167,85 @@ const join = defineCollection({
   })
 });
 
-const portfolio = defineCollection({
-  name: 'Portfolio',
+const portfolioSchema = s.object({
+  heading: s.string(),
+  anchor: s.object({
+    href: href(),
+    title: s.string(),
+    image: s.object({
+      asset: s.enum(['istqb', 'ireb']),
+      alt: s.string()
+    })
+  }),
+  body: s.markdown()
+});
+
+const istqbPortfolio = defineCollection({
+  name: 'IstqbPortfolio',
   pattern: 'sections/portfolio.md',
   single: true,
-  schema: s.object({
-    heading: s.string(),
-    anchor: s.object({
-      title: s.string(),
-      image: s.object({
-        alt: s.string()
-      })
-    }),
-    body: s.markdown()
-  })
+  schema: portfolioSchema
 });
 
-const dictionary = defineCollection({
-  name: 'Dictionary',
+const irebPortfolio = defineCollection({
+  name: 'IrebPortfolio',
+  pattern: 'sections/ireb-portfolio.md',
+  single: true,
+  schema: portfolioSchema
+});
+
+const dictionarySchema = s.object({
+  heading: s.string(),
+  description: s.string(),
+  link: s.object({
+    href: href(),
+    text: s.string()
+  }),
+  body: s.markdown()
+});
+
+const istqbDictionary = defineCollection({
+  name: 'IstqbDictionary',
   pattern: 'sections/portfolio/dictionary.md',
   single: true,
-  schema: s.object({
-    heading: s.string(),
-    description: s.string(),
-    link: s.object({
-      href: href(),
-      text: s.string()
-    }),
-    body: s.markdown()
-  })
+  schema: dictionarySchema
 });
 
-const scr = defineCollection({
-  name: 'Scr',
-  pattern: 'sections/portfolio/scr.md',
+const irebDictionary = defineCollection({
+  name: 'IrebDictionary',
+  pattern: 'sections/ireb-portfolio/dictionary.md',
   single: true,
-  schema: s.object({
-    heading: s.string(),
-    description: s.string(),
-    registryLink: s.object({
+  schema: dictionarySchema
+});
+
+const scrSchema = s.object({
+  heading: s.string(),
+  description: s.string(),
+  registryLink: s.object({
+    href: href(),
+    text: s.string()
+  }),
+  addToRegistryLink: s
+    .object({
       href: href(),
       text: s.string()
-    }),
-    addToRegistryLink: s
-      .object({
-        href: href(),
-        text: s.string()
-      })
-      .optional(),
-    body: s.markdown()
-  })
+    })
+    .optional(),
+  body: s.markdown()
+});
+
+const istqbScr = defineCollection({
+  name: 'IstqbScr',
+  pattern: 'sections/portfolio/scr.md',
+  single: true,
+  schema: scrSchema
+});
+
+const irebScr = defineCollection({
+  name: 'IrebScr',
+  pattern: 'sections/ireb-portfolio/scr.md',
+  single: true,
+  schema: scrSchema
 });
 
 const scrPage = defineCollection({
@@ -707,9 +740,12 @@ export default defineConfig({
     accreditation,
     featuredContent,
     join,
-    portfolio,
-    dictionary,
-    scr,
+    istqbPortfolio,
+    irebPortfolio,
+    istqbDictionary,
+    irebDictionary,
+    istqbScr,
+    irebScr,
     scrPage,
     wbtPoland2026Page,
     wbtFinal2026Page,

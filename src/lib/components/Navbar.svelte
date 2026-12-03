@@ -65,20 +65,35 @@
             <NavigationMenu.Item class="relative">
               <NavigationMenu.Trigger>
                 {#snippet child({ props })}
-                  <!-- eslint-disable svelte/no-navigation-without-resolve -->
-                  <a
-                    href={item.href}
-                    {...props}
-                    data-testid="navbar-desktop-dropdown-navigation-item"
-                    class="group flex items-center gap-1.5 text-gray-600 font-medium px-4 py-2.5 hover:text-primary no-underline cursor-pointer text-base"
-                  >
-                    {text}
-                    <IconChevronDown
-                      aria-hidden="true"
-                      class="w-4 h-4 opacity-40 transition-transform duration-200 group-data-[state=open]:rotate-180"
-                    />
-                  </a>
-                  <!-- eslint-enable svelte/no-navigation-without-resolve -->
+                  {#if item.href}
+                    <!-- eslint-disable svelte/no-navigation-without-resolve -->
+                    <a
+                      href={item.href}
+                      {...props}
+                      data-testid="navbar-desktop-dropdown-navigation-item"
+                      class="group flex items-center gap-1.5 text-gray-600 font-medium px-4 py-2.5 hover:text-primary no-underline cursor-pointer text-base"
+                    >
+                      {text}
+                      <IconChevronDown
+                        aria-hidden="true"
+                        class="w-4 h-4 opacity-40 transition-transform duration-200 group-data-[state=open]:rotate-180"
+                      />
+                    </a>
+                    <!-- eslint-enable svelte/no-navigation-without-resolve -->
+                  {:else}
+                    <button
+                      type="button"
+                      {...props}
+                      data-testid="navbar-desktop-dropdown-navigation-item"
+                      class="group flex items-center gap-1.5 text-gray-600 font-medium px-4 py-2.5 hover:text-primary bg-transparent border-none cursor-pointer text-base"
+                    >
+                      {text}
+                      <IconChevronDown
+                        aria-hidden="true"
+                        class="w-4 h-4 opacity-40 transition-transform duration-200 group-data-[state=open]:rotate-180"
+                      />
+                    </button>
+                  {/if}
                 {/snippet}
               </NavigationMenu.Trigger>
               <NavigationMenu.Content
@@ -155,49 +170,50 @@
       transition:slide={{ duration: 200 }}
     >
       <nav aria-label={navigation.ariaLabel} class="max-w-270 mx-auto px-4 py-2 flex flex-col">
-        {#each navbarItems as { text, ...item }, index (index)}
-          {#if 'children' in item}
-            <div>
-              <button
-                type="button"
-                class="flex items-center justify-between w-full px-3 py-3 text-gray-600 text-sm font-medium bg-transparent border-none cursor-pointer hover:text-primary"
-                aria-expanded={openGroup === text}
-                onclick={() => (openGroup = openGroup === text ? null : text)}
-                data-testid="navbar-mobile-dropdown-navigation-item"
+        <div class="flex flex-col divide-y divide-gray-100">
+          {#each navbarItems as { text, ...item }, index (index)}
+            {#if 'children' in item}
+              <div>
+                <button
+                  type="button"
+                  class="flex items-center justify-between w-full px-3 py-3 text-gray-600 text-sm font-medium bg-transparent border-none cursor-pointer hover:text-primary"
+                  aria-expanded={openGroup === text}
+                  onclick={() => (openGroup = openGroup === text ? null : text)}
+                  data-testid="navbar-mobile-dropdown-navigation-item"
+                >
+                  {text}
+                  <IconChevronDown
+                    aria-hidden="true"
+                    class={`w-4 h-4 opacity-40 transition-transform duration-200 ${openGroup === text ? 'rotate-180' : ''}`}
+                  />
+                </button>
+                {#if openGroup === text}
+                  <div class="flex flex-col pl-4 pb-2" transition:slide={{ duration: 200 }}>
+                    {#each item.children as { href, text }, index (index)}
+                      <!-- eslint-disable svelte/no-navigation-without-resolve -->
+                      <a
+                        {href}
+                        data-testid="navbar-mobile-child-navigation-item"
+                        class="text-gray-600 text-sm py-2.5 no-underline hover:text-primary"
+                        onclick={handleClose}>{text}</a
+                      >
+                      <!-- eslint-enable svelte/no-navigation-without-resolve -->
+                    {/each}
+                  </div>
+                {/if}
+              </div>
+            {:else}
+              <!-- eslint-disable svelte/no-navigation-without-resolve -->
+              <a
+                href={item.href}
+                data-testid="navbar-mobile-navigation-item"
+                class="text-gray-600 text-sm font-medium px-3 py-3 no-underline hover:text-primary"
+                onclick={handleClose}>{text}</a
               >
-                {text}
-                <IconChevronDown
-                  aria-hidden="true"
-                  class={`w-4 h-4 opacity-40 transition-transform duration-200 ${openGroup === text ? 'rotate-180' : ''}`}
-                />
-              </button>
-              {#if openGroup === text}
-                <div class="flex flex-col pl-4 pb-2" transition:slide={{ duration: 200 }}>
-                  {#each item.children as { href, text }, index (index)}
-                    <!-- eslint-disable svelte/no-navigation-without-resolve -->
-                    <a
-                      {href}
-                      data-testid="navbar-mobile-child-navigation-item"
-                      class="text-gray-600 text-sm py-2.5 no-underline hover:text-primary"
-                      onclick={handleClose}>{text}</a
-                    >
-                    <!-- eslint-enable svelte/no-navigation-without-resolve -->
-                  {/each}
-                </div>
-              {/if}
-            </div>
-          {:else}
-            <div class="h-px bg-gray-100"></div>
-            <!-- eslint-disable svelte/no-navigation-without-resolve -->
-            <a
-              href={item.href}
-              data-testid="navbar-mobile-navigation-item"
-              class="text-gray-600 text-sm font-medium px-3 py-3 no-underline hover:text-primary"
-              onclick={handleClose}>{text}</a
-            >
-            <!-- eslint-enable svelte/no-navigation-without-resolve -->
-          {/if}
-        {/each}
+              <!-- eslint-enable svelte/no-navigation-without-resolve -->
+            {/if}
+          {/each}
+        </div>
         <div class="px-3 py-3 pt-2">
           <!-- eslint-disable svelte/no-navigation-without-resolve -->
           <a
