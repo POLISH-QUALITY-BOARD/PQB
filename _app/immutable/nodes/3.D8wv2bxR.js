@@ -1,5 +1,5 @@
 import{r as e}from"../chunks/Bbx7GJzA.js";import{t}from"../chunks/DbQ7ceRq.js";var n={heading:`Polityka prywatności`,languageSwitch:{href:`/privacy-policy`,text:`English version`,lang:`en`},body:`<h1>Polityka prywatności Stowarzyszenia Polish Quality Board</h1>
-<p>Wersja 1.1 z 07.11.2026. W razie rozbieżności między wersjami językowymi rozstrzyga wersja polska.</p>
+<p>Wersja 1.2 z 06.12.2026. W razie rozbieżności między wersjami językowymi rozstrzyga wersja polska.</p>
 <h2>1. Administrator danych i kontakt</h2>
 <p>Administratorem Twoich danych osobowych w rozumieniu art. 4 pkt 7 RODO (rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679) jest <strong>Stowarzyszenie Polish Quality Board</strong> z siedzibą w Niemczu, ul. ks. H. Mrossy 4c/14, 86-032 Niemcz, KRS 0001200368, NIP 5543040791, REGON 543007740 (dalej: „PQB”).</p>
 <p>PQB nie wyznaczyło inspektora ochrony danych. W sprawach ochrony danych osobowych kontaktuj się z nami:</p>
@@ -277,18 +277,23 @@ import{r as e}from"../chunks/Bbx7GJzA.js";import{t}from"../chunks/DbQ7ceRq.js";v
 <p><strong>Zakres danych.</strong></p>
 <ul>
 <li>Osoby reprezentujące dostawcę szkoleń i osoby kontaktowe: imię i nazwisko, funkcja, adres e-mail, numer telefonu.</li>
-<li>Trenerzy: imię i nazwisko, adres e-mail, posiadane certyfikaty (nazwa, numer, data), opis doświadczenia zawodowego i dydaktycznego (CV), wyniki oceny lub obserwacji szkolenia prowadzonej w ramach akredytacji.</li>
+<li>Autorzy akredytowanych materiałów szkoleniowych będący osobami fizycznymi, w tym członkowie zespołów autorskich: imię i nazwisko. Jeżeli autorem jest firma lub inna organizacja, w rejestrze podajemy jej nazwę.</li>
+<li>Trenerzy: imię i nazwisko, adres e-mail, adres strony internetowej lub profilu zawodowego (np. LinkedIn) wskazany we wniosku, posiadane certyfikaty (nazwa, numer, data), opis doświadczenia zawodowego i dydaktycznego (CV), wyniki oceny lub obserwacji szkolenia prowadzonej w ramach akredytacji.</li>
+<li>Trenerzy, którzy wyrazili zgodę: zdjęcie (wizerunek) przekazane przez trenera.</li>
 </ul>
 <p><strong>Cele i podstawy prawne.</strong></p>
 <ul>
 <li>Rozpatrzenie wniosku, akredytacja i jej utrzymanie, nadzór nad jakością szkoleń – art. 6 ust. 1 lit. b RODO wobec osób składających wniosek we własnym imieniu, art. 6 ust. 1 lit. f RODO wobec trenerów i przedstawicieli zgłoszonych przez dostawcę (interes PQB w prowadzeniu akredytacji zgodnie z wymaganiami ISTQB®).</li>
-<li>Publikacja listy akredytowanych dostawców – art. 6 ust. 1 lit. f RODO.</li>
+<li>Publikacja rejestru akredytowanych dostawców i akredytowanych materiałów szkoleniowych (w tym autora lub autorów materiału) na pqb.org.pl oraz przekazanie tych danych ISTQB® do publikacji na istqb.org – art. 6 ust. 1 lit. f RODO (interes PQB oraz uczestników i organizatorów szkoleń w możliwości sprawdzenia, czy dostawca i materiały mają ważną akredytację).</li>
+<li>Publikacja w rejestrze akredytacji na pqb.org.pl imienia i nazwiska trenera, zakresu akredytacji oraz adresu strony lub profilu wskazanego we wniosku – art. 6 ust. 1 lit. f RODO (interes PQB oraz uczestników i organizatorów szkoleń w możliwości sprawdzenia, czy trener ma ważną akredytację).</li>
+<li>Zdjęcie przy wpisie w rejestrze akredytacji oraz imię, nazwisko i zdjęcie trenera w materiałach informacyjnych i promocyjnych PQB (na pqb.org.pl i w mediach społecznościowych PQB) – art. 6 ust. 1 lit. a RODO (zgoda) i art. 81 ust. 1 ustawy o prawie autorskim i prawach pokrewnych.</li>
 <li>Rozliczenie opłat akredytacyjnych – moduł B.</li>
 </ul>
-<p><strong>Odbiorcy.</strong> ISTQB® – dane akredytowanych dostawców i, jeśli wymagają tego zasady ISTQB®, trenerów. Osoby oceniające materiały szkoleniowe lub obserwujące szkolenia na zlecenie PQB – zobowiązane do poufności. Lista akredytowanych dostawców jest publiczna na pqb.org.pl i istqb.org; imiona i nazwiska trenerów publikujemy wyłącznie za ich zgodą (art. 6 ust. 1 lit. a RODO).</p>
+<p><strong>Odbiorcy.</strong> ISTQB® (Belgia) – dane akredytowanych dostawców i materiałów szkoleniowych, a jeśli wymagają tego zasady ISTQB®, także trenerów; ISTQB® publikuje informacje o akredytacjach na istqb.org. Osoby oceniające materiały szkoleniowe lub obserwujące szkolenia na zlecenie PQB – zobowiązane do poufności. Rejestr akredytowanych dostawców i materiałów szkoleniowych jest publiczny na pqb.org.pl i istqb.org, a rejestr akredytowanych trenerów – na pqb.org.pl. Zdjęcia trenerów i materiały promocyjne z ich udziałem publikujemy wyłącznie za zgodą. Treści zamieszczone w mediach społecznościowych PQB przetwarzają także operatorzy tych serwisów (moduł I), na zasadach z punktu 3.4.</p>
+<p><strong>Zgoda na wizerunek.</strong> Zgoda jest dobrowolna i nieodpłatna. Nie jest warunkiem uzyskania, przedłużenia ani utrzymania akredytacji, a jej brak nie wpływa na ocenę wniosku. Możesz ją wycofać w całości lub w części w dowolnym momencie, pisząc na <a href="mailto:rodo@pqb.org.pl">rodo@pqb.org.pl</a> (punkt 3.1). Przekazując nam zdjęcie, udzielasz PQB nieodpłatnej, niewyłącznej licencji na jego wykorzystanie w zakresie zgody. Wobec publikacji w rejestrze akredytacji możesz wnieść sprzeciw (punkt 3.1).</p>
 <p><strong>Źródło danych.</strong> Od Ciebie albo od dostawcy szkoleń, który zgłosił Cię jako trenera lub osobę kontaktową (art. 14 RODO).</p>
-<p><strong>Okres przechowywania.</strong> Przez okres akredytacji, a po jej wygaśnięciu lub odmowie – przez okres przedawnienia roszczeń (punkt 3.5).</p>
-<p><strong>Czy musisz podać dane.</strong> Tak – bez nich nie możemy przeprowadzić akredytacji.</p>
+<p><strong>Okres przechowywania.</strong> Przez okres akredytacji, a po jej wygaśnięciu lub odmowie – przez okres przedawnienia roszczeń (punkt 3.5). Wpis w rejestrze akredytacji – przez okres akredytacji. Zdjęcia i materiały promocyjne – do czasu wycofania zgody; po wycofaniu usuwamy je z kanałów, które kontrolujemy. Dokument zgody lub jej wycofania przechowujemy przez okres przedawnienia roszczeń (punkt 3.5), aby móc wykazać, że zgoda została udzielona.</p>
+<p><strong>Czy musisz podać dane.</strong> Dane potrzebne do akredytacji, w tym publikowane w rejestrze – tak, bez nich nie możemy jej przeprowadzić. Zgoda na wykorzystanie zdjęcia i udział w materiałach promocyjnych – nie, jest dobrowolna.</p>
 <h2>Moduł F – Pracownicy i kandydaci do pracy</h2>
 <p>Moduł stosujemy, gdy PQB prowadzi rekrutację lub zatrudnia pracowników na podstawie umowy o pracę. Osoby współpracujące na podstawie umów cywilnoprawnych opisuje moduł D.</p>
 <p><strong>Zakres danych.</strong></p>
@@ -462,4 +467,9 @@ import{r as e}from"../chunks/Bbx7GJzA.js";import{t}from"../chunks/DbQ7ceRq.js";v
 
 
 
-<table><thead><tr><th>Wersja</th><th>Data</th><th>Zmiana</th></tr></thead><tbody><tr><td>1.0</td><td>17.10.2026</td><td>Pierwsza wersja: część wspólna i moduły A–K</td></tr><tr><td>1.1</td><td>07.11.2026</td><td>Google Cloud w punkcie 3.3; źródło danych w module A (portal partnerów, centra egzaminacyjne); użytkownicy portalu partnerów w module D</td></tr></tbody></table>`};function r(r){t(r,e(()=>n,{lang:`pl`}))}export{r as component};
+
+
+
+
+
+<table><thead><tr><th>Wersja</th><th>Data</th><th>Zmiana</th></tr></thead><tbody><tr><td>1.0</td><td>17.10.2026</td><td>Pierwsza wersja: część wspólna i moduły A–K</td></tr><tr><td>1.1</td><td>07.11.2026</td><td>Google Cloud w punkcie 3.3; źródło danych w module A (portal partnerów, centra egzaminacyjne); użytkownicy portalu partnerów w module D</td></tr><tr><td>1.2</td><td>06.12.2026</td><td>Moduł E: rejestr trenerów, dostawców i materiałów (pqb.org.pl, ISTQB®/istqb.org) na podstawie uzasadnionego interesu; zdjęcia i materiały promocyjne za zgodą</td></tr></tbody></table>`};function r(r){t(r,e(()=>n,{lang:`pl`}))}export{r as component};

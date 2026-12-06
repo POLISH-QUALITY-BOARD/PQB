@@ -1,5 +1,5 @@
 import{r as e}from"../chunks/Bbx7GJzA.js";import{t}from"../chunks/DbQ7ceRq.js";var n={heading:`Privacy Policy`,languageSwitch:{href:`/polityka-prywatnosci`,text:`Wersja polska`,lang:`pl`},body:`<h1>Privacy Policy of Stowarzyszenie Polish Quality Board</h1>
-<p>Version 1.1 of 7 November 2026. In the event of any discrepancy between the language versions, the Polish version prevails.</p>
+<p>Version 1.2 of 6 December 2026. In the event of any discrepancy between the language versions, the Polish version prevails.</p>
 <h2>1. Controller and contact</h2>
 <p>The controller of your personal data within the meaning of Art. 4(7) GDPR (Regulation (EU) 2016/679 of the European Parliament and of the Council) is <strong>Stowarzyszenie Polish Quality Board</strong>, an association with its registered office in Niemcz, ul. ks. H. Mrossy 4c/14, 86-032 Niemcz, Poland, KRS 0001200368, NIP (tax ID) 5543040791, REGON 543007740 (“PQB”).</p>
 <p>PQB has not appointed a data protection officer. For data protection matters, contact us:</p>
@@ -277,18 +277,23 @@ import{r as e}from"../chunks/Bbx7GJzA.js";import{t}from"../chunks/DbQ7ceRq.js";v
 <p><strong>Scope of data.</strong></p>
 <ul>
 <li>Training provider representatives and contact persons: full name, role, e-mail address, telephone number.</li>
-<li>Trainers: full name, e-mail address, certificates held (name, number, date), description of professional and teaching experience (CV), results of the assessment or observation of a training course carried out as part of accreditation.</li>
+<li>Authors of accredited training materials who are natural persons, including members of author teams: full name. Where the author is a company or another organisation, the register shows its name.</li>
+<li>Trainers: full name, e-mail address, website or professional profile address (e.g. LinkedIn) given in the application, certificates held (name, number, date), description of professional and teaching experience (CV), results of the assessment or observation of a training course carried out as part of accreditation.</li>
+<li>Trainers who have given consent: photograph (image) provided by the trainer.</li>
 </ul>
 <p><strong>Purposes and legal bases.</strong></p>
 <ul>
 <li>Considering the application, granting and maintaining accreditation, quality oversight of training – Art. 6(1)(b) GDPR for people applying in their own name; Art. 6(1)(f) GDPR for trainers and representatives named by the provider (PQB’s interest in running accreditation in line with ISTQB® requirements).</li>
-<li>Publishing the list of accredited providers – Art. 6(1)(f) GDPR.</li>
+<li>Publishing the register of accredited providers and accredited training materials (including the author or authors of the materials) on pqb.org.pl and sharing this data with ISTQB® for publication on istqb.org – Art. 6(1)(f) GDPR (the interest of PQB and of course participants and organisers in being able to check whether a provider and its materials hold valid accreditation).</li>
+<li>Publishing in the accreditation register on pqb.org.pl the trainer’s name, scope of accreditation and the website or profile address given in the application – Art. 6(1)(f) GDPR (the interest of PQB and of course participants and organisers in being able to check whether a trainer holds valid accreditation).</li>
+<li>The photograph next to the entry in the accreditation register, and the trainer’s name and photograph in PQB’s information and promotional materials (on pqb.org.pl and on PQB’s social media) – Art. 6(1)(a) GDPR (consent) and Art. 81(1) of the Polish Act on Copyright and Related Rights.</li>
 <li>Settling accreditation fees – module B.</li>
 </ul>
-<p><strong>Recipients.</strong> ISTQB® – data of accredited providers and, where ISTQB® rules require it, of trainers. People assessing training materials or observing courses on behalf of PQB – bound by confidentiality. The list of accredited providers is public on pqb.org.pl and istqb.org; we publish trainers’ names only with their consent (Art. 6(1)(a) GDPR).</p>
+<p><strong>Recipients.</strong> ISTQB® (Belgium) – data of accredited providers and training materials and, where ISTQB® rules require it, of trainers; ISTQB® publishes accreditation information on istqb.org. People assessing training materials or observing courses on behalf of PQB – bound by confidentiality. The register of accredited providers and training materials is public on pqb.org.pl and istqb.org, and the register of accredited trainers on pqb.org.pl. We publish trainers’ photographs and promotional materials featuring them only with consent. Content posted on PQB’s social media is also processed by the operators of those services (module I), as described in section 3.4.</p>
+<p><strong>Consent to the use of image.</strong> Consent is voluntary and free of charge. It is not a condition for obtaining, renewing or keeping accreditation, and refusing it does not affect the assessment of the application. You can withdraw it in whole or in part at any time by writing to <a href="mailto:rodo@pqb.org.pl">rodo@pqb.org.pl</a> (section 3.1). By providing us with a photograph, you grant PQB a free, non-exclusive licence to use it within the scope of your consent. You may object to publication in the accreditation register (section 3.1).</p>
 <p><strong>Source of data.</strong> From you or from the training provider that named you as a trainer or contact person (Art. 14 GDPR).</p>
-<p><strong>Retention period.</strong> For the period of accreditation and, after it expires or is refused, for the limitation period for claims (section 3.5).</p>
-<p><strong>Is providing data required?</strong> Yes – without it we cannot carry out the accreditation.</p>
+<p><strong>Retention period.</strong> For the period of accreditation and, after it expires or is refused, for the limitation period for claims (section 3.5). The entry in the accreditation register – for the period of accreditation. Photographs and promotional materials – until consent is withdrawn; after withdrawal we remove them from the channels we control. We keep the consent form or the withdrawal for the limitation period for claims (section 3.5) so that we can demonstrate that consent was given.</p>
+<p><strong>Is providing data required?</strong> Data needed for accreditation, including data published in the register – yes, without it we cannot carry out the accreditation. Consent to the use of your photograph and to appearing in promotional materials – no, it is voluntary.</p>
 <h2>Module F – Employees and job applicants</h2>
 <p>This module applies when PQB recruits or employs staff under employment contracts. People working under civil-law contracts are covered by module D.</p>
 <p><strong>Scope of data.</strong></p>
@@ -462,4 +467,9 @@ import{r as e}from"../chunks/Bbx7GJzA.js";import{t}from"../chunks/DbQ7ceRq.js";v
 
 
 
-<table><thead><tr><th>Version</th><th>Date</th><th>Change</th></tr></thead><tbody><tr><td>1.0</td><td>17.10.2026</td><td>First version: common part and modules A–K</td></tr><tr><td>1.1</td><td>07.11.2026</td><td>Google Cloud in section 3.3; source of data in module A (partner portal, exam centres); partner portal users in module D</td></tr></tbody></table>`};function r(r){t(r,e(()=>n,{lang:`en`}))}export{r as component};
+
+
+
+
+
+<table><thead><tr><th>Version</th><th>Date</th><th>Change</th></tr></thead><tbody><tr><td>1.0</td><td>17.10.2026</td><td>First version: common part and modules A–K</td></tr><tr><td>1.1</td><td>07.11.2026</td><td>Google Cloud in section 3.3; source of data in module A (partner portal, exam centres); partner portal users in module D</td></tr><tr><td>1.2</td><td>06.12.2026</td><td>Module E: register of trainers, providers and materials (pqb.org.pl, ISTQB®/istqb.org) based on legitimate interest; photographs and promotional materials with consent</td></tr></tbody></table>`};function r(r){t(r,e(()=>n,{lang:`en`}))}export{r as component};
