@@ -19,8 +19,8 @@
           testId: 'statutes-download-pl'
         }
       }
-    },
-    {
+    }
+    /* {
       trigger: { value: 'en', title: 'English', testId: 'statutes-tab-en' },
       content: {
         title: 'Constitution of PQB',
@@ -33,7 +33,7 @@
           testId: 'statutes-download-en'
         }
       }
-    }
+    } */
   ];
 
   let activeTab = $state('pl');
