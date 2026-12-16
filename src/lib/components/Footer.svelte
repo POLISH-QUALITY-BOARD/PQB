@@ -1,13 +1,15 @@
 <script lang="ts">
+  import IconDiscord from '#lib/components/icons/Discord.svelte';
+  import IconFacebook from '#lib/components/icons/Facebook.svelte';
+  import IconGithub from '#lib/components/icons/GitHub.svelte';
+  import LinkedIn from '#lib/components/icons/LinkedIn.svelte';
   import { resetCookieConsent } from '#lib/stores/cookieConsent.js';
   import type { Footer } from '#velite';
-  import IconEmailOutline from '~icons/mdi/email-outline';
-  import IconFileDocumentOutline from '~icons/mdi/file-document-outline';
-  import IconMapMarkerOutline from '~icons/mdi/map-marker-outline';
-  import IconDiscord from '~icons/simple-icons/discord';
-  import IconFacebook from '~icons/simple-icons/facebook';
-  import IconGithub from '~icons/simple-icons/github';
-  import IconLinkedin from '~icons/simple-icons/linkedin';
+  import {
+    Mail as IconEmailOutline,
+    FileText as IconFileDocumentOutline,
+    MapPin as IconMapMarkerOutline
+  } from '@lucide/svelte';
 
   let {
     brand,
@@ -41,16 +43,16 @@
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.linkedin.ariaLabel}
-            class="w-9 h-9 rounded-lg bg-gray-200 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white"
+            class="w-9 h-9 rounded-lg bg-gray-200 flex items-center justify-center text-gray-600 hover:bg-gray-300 hover:text-white"
           >
-            <IconLinkedin width="16" height="16" />
+            <LinkedIn aria-hidden="true" width="16" height="16" />
           </a>
           <a
             href={social.facebook.href}
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.facebook.ariaLabel}
-            class="w-9 h-9 rounded-lg bg-gray-200 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white"
+            class="w-9 h-9 rounded-lg bg-gray-200 flex items-center justify-center text-gray-600 hover:bg-gray-300 hover:text-white"
           >
             <IconFacebook width="16" height="16" />
           </a>
@@ -59,7 +61,7 @@
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.github.ariaLabel}
-            class="w-9 h-9 rounded-lg bg-gray-200 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white"
+            class="w-9 h-9 rounded-lg bg-gray-200 flex items-center justify-center text-gray-600 hover:bg-gray-300 hover:text-white"
           >
             <IconGithub width="16" height="16" />
           </a>
@@ -68,9 +70,9 @@
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.discord.ariaLabel}
-            class="w-9 h-9 rounded-lg bg-gray-200 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white"
+            class="w-9 h-9 rounded-lg bg-gray-200 flex items-center justify-center text-gray-600 hover:bg-gray-300 hover:text-white"
           >
-            <IconDiscord width="16" height="16" />
+            <IconDiscord width="21" height="16" />
           </a>
           <!-- eslint-enable svelte/no-navigation-without-resolve -->
         </div>

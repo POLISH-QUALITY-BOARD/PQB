@@ -1,17 +1,17 @@
 import Announcement from '#lib/components/Announcement.svelte';
-import { faker } from '@faker-js/faker';
 import { describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 import { page } from 'vitest/browser';
 
 describe('Announcement.svelte', () => {
   it('renders', async () => {
-    const text = faker.lorem.sentence();
+    const istqb = 'Rada Krajowa ISTQB w Polsce';
+    const ireb = 'Afiliowany członek IREB<';
 
     await render(Announcement, {
-      props: { body: `<p>${text}</p>` }
+      props: { istqb, ireb }
     });
 
-    await expect.element(page.getByTestId('announcement')).toHaveTextContent(text);
+    await expect.element(page.getByTestId('announcement')).toHaveTextContent(`${istqb} ${ireb}`);
   });
 });

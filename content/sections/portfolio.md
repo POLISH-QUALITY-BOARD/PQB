@@ -1,8 +1,10 @@
 ---
 heading: Portfolio ISTQB®
 anchor:
+  href: https://www.istqb.org/
   title: Przejdź do strony ISTQB®
   image:
+    asset: istqb
     alt: ISTQB® Portfolio - Opcje certyfikacji
 ---
 

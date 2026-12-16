@@ -6,8 +6,10 @@ navigation:
   links:
     - href: /#o-nas
       text: O nas
-    - href: /#portfolio-istqb
+    - href: /portfolio-istqb
       text: Portfolio ISTQB®
+    - href: /portfolio-ireb
+      text: Portfolio IREB®
     - href: /sylabusy
       text: Sylabusy
     - href: /#akredytacja
@@ -21,10 +23,12 @@ documents:
   links:
     - href: /documents/Statut_PQB.pdf
       text: Statut PQB (PL)
-    - href: /documents/Statut_PQB_en-US.pdf
-      text: Statutes of PQB (EN)
+    # - href: /documents/Statut_PQB_en-US.pdf
+    #   text: Statutes of PQB (EN)
     - href: /documents/exam/PQB.Egzaminy.zdalne-Przewodnik.dla.kandydata.PL.pdf
       text: Egzaminy zdalne – przewodnik dla kandydata (PL)
+    - href: /documents/IREB_community_affiliated_member_Certificate_PolishQualityBoard_pl.pdf
+      text: Certyfikat IREB®
 contact:
   label: Kontakt
   email:
@@ -50,7 +54,6 @@ copyright: Polish Quality Board. Wszelkie prawa zastrzeżone.
 additionalItems:
   - 'KRS: 0001200368'
   - 'NIP: 5543040791'
-  - 'REGON: 543007740'
 privacyPolicy:
   href: /polityka-prywatnosci
   text: Polityka prywatności
