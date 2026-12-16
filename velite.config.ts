@@ -68,7 +68,7 @@ const navbar = defineCollection({
         })
       ])
     ),
-    joinUsButton: s.object({
+    shopButton: s.object({
       href: href(),
       text: s.string()
     })
