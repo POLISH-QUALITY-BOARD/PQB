@@ -1,14 +1,9 @@
 <script lang="ts">
   import type { Navbar } from '#velite';
   import { resolve } from '$app/paths';
-  import {
-    UserRoundPlus as IconAccountPlusOutline,
-    ChevronDown as IconChevronDown
-  } from '@lucide/svelte';
+  import { ChevronDown as IconChevronDown, ShoppingCart as IconShoppingCart } from '@lucide/svelte';
   import { NavigationMenu } from 'bits-ui';
   import { slide } from 'svelte/transition';
-  import IconCartOutline from '~icons/mdi/cart-outline';
-  import IconChevronDown from '~icons/mdi/chevron-down';
 
   let { brand, navigation, hamburgerButton, navbarItems, shopButton }: Navbar = $props();
 
@@ -134,7 +129,7 @@
             data-testid="navbar-desktop-shop-button"
             class="inline-flex items-center gap-2 text-sm font-semibold text-white bg-linear-to-br from-accent to-accent-dark hover:from-accent-dark hover:to-accent-dark pl-3.5 pr-5 py-2 rounded-lg no-underline"
           >
-            <IconCartOutline aria-hidden="true" width="16" height="16" />
+            <IconShoppingCart aria-hidden="true" width="16" height="16" />
             {shopButton.text}
           </NavigationMenu.Link>
           <!-- eslint-enable svelte/no-navigation-without-resolve -->
@@ -224,7 +219,7 @@
             class="inline-flex items-center justify-center gap-2 text-sm font-semibold text-white bg-linear-to-br from-accent to-accent-dark hover:from-accent-dark hover:to-accent-dark pl-3.5 pr-5 py-3 rounded-lg no-underline w-full"
             onclick={handleClose}
           >
-            <IconCartOutline aria-hidden="true" width="16" height="16" />
+            <IconShoppingCart aria-hidden="true" width="16" height="16" />
             {shopButton.text}
           </a>
           <!-- eslint-enable svelte/no-navigation-without-resolve -->
